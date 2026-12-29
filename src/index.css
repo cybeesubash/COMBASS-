@@ -1,0 +1,311 @@
+@import "tailwindcss";
+
+:root {
+  /* Authentic Combass Holidays Logo Palette: White, Obsidian Black & Royal Blue */
+  --brand-white: #FFFFFF;
+  --surface-ice: #F6F8FC;
+  --surface-mist: #EEF2FA;
+  --brand-black: #050814;
+  --brand-midnight: #0A1128;
+  --brand-navy: #0F1D44;
+  --royal-blue: #1D4ED8;
+  --royal-blue-bright: #2563EB;
+  --electric-cyan: #0EA5E9;
+  --indigo-accent: #4F46E5;
+  --silver-slate: #475569;
+  --silver-light: #CBD5E1;
+
+  --ink-dark: #070C1F;
+  --ink-muted-light: #475569;
+  --ink-muted-dark: #B6C2D9;
+  --border-light: rgba(10, 17, 40, 0.12);
+  --border-dark: rgba(255, 255, 255, 0.14);
+
+  /* Compatibility aliases so all safari comparison components match the logo palette */
+  --safari-forest: #0F1D44;
+  --deep-jungle: #050814;
+  --ivory: #FFFFFF;
+  --warm-sand: #93C5FD;
+  --champagne-gold: #2563EB;
+  --earth-brown: #1D4ED8;
+  --white: #FFFFFF;
+
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--brand-black);
+    color: var(--ink-dark);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--brand-black);
+    margin: 0;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-meta {
+    font-family: var(--font-mono);
+  }
+
+  ::selection {
+    background-color: var(--royal-blue);
+    color: var(--brand-white);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--royal-blue-bright);
+    outline-offset: 3px;
+  }
+}
+
+/* Signature Brand Surfaces */
+.section-white {
+  background-color: var(--brand-white);
+  color: var(--ink-dark);
+}
+
+.section-ice {
+  background-color: var(--surface-ice);
+  color: var(--ink-dark);
+}
+
+.section-midnight {
+  background-color: var(--brand-midnight);
+  color: var(--brand-white);
+}
+
+.section-obsidian {
+  background-color: var(--brand-black);
+  color: var(--brand-white);
+}
+
+.section-ivory {
+  background-color: var(--brand-white);
+  color: var(--ink-dark);
+}
+
+.section-sand {
+  background-color: var(--surface-ice);
+  color: var(--ink-dark);
+}
+
+.section-forest {
+  background-color: var(--brand-midnight);
+  color: var(--brand-white);
+}
+
+.section-jungle {
+  background-color: var(--brand-black);
+  color: var(--brand-white);
+}
+
+.eyebrow-dark {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--royal-blue);
+}
+
+.eyebrow-light {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #60A5FA;
+}
+
+.hairline-rule-dark {
+  border-color: var(--border-dark);
+}
+
+.hairline-rule-light {
+  border-color: var(--border-light);
+}
+
+.brand-gradient-text {
+  background: linear-gradient(120deg, #38BDF8 0%, #2563EB 52%, #6366F1 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Luxury Button System (Royal Blue / White / Obsidian Black) */
+.btn-royal,
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  background: linear-gradient(135deg, #1D4ED8 0%, #2563EB 55%, #0284C7 100%);
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.95rem 1.9rem;
+  border: 1px solid rgba(96, 165, 250, 0.35);
+  transition: transform 240ms ease, box-shadow 260ms ease, filter 240ms ease;
+  cursor: pointer;
+}
+
+.btn-royal:hover,
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(37, 99, 235, 0.35);
+  filter: brightness(1.08);
+}
+
+.btn-outline-light {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  background-color: rgba(255, 255, 255, 0.04);
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.95rem 1.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  transition: background-color 240ms ease, border-color 240ms ease, transform 220ms ease;
+  cursor: pointer;
+}
+
+.btn-outline-light:hover {
+  background-color: rgba(37, 99, 235, 0.2);
+  border-color: #60A5FA;
+  transform: translateY(-2px);
+}
+
+.btn-forest {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  background-color: #0A1128;
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.95rem 1.9rem;
+  border: 1px solid #0A1128;
+  transition: background-color 240ms ease, border-color 240ms ease, transform 220ms ease;
+  cursor: pointer;
+}
+
+.btn-forest:hover {
+  background-color: #1D4ED8;
+  border-color: #1D4ED8;
+  transform: translateY(-2px);
+}
+
+.btn-outline-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  background-color: transparent;
+  color: #0A1128;
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.95rem 1.9rem;
+  border: 1px solid rgba(10, 17, 40, 0.28);
+  transition: background-color 240ms ease, color 240ms ease, border-color 240ms ease, transform 220ms ease;
+  cursor: pointer;
+}
+
+.btn-outline-dark:hover {
+  background-color: #0A1128;
+  border-color: #0A1128;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 3D Brand Logo Stage & Metallic Specular Sweep */
+.logo-3d-stage {
+  perspective: 1100px;
+}
+
+.logo-3d-card {
+  transform-style: preserve-3d;
+  position: relative;
+}
+
+.metallic-sweep {
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.18) 45%,
+    rgba(96, 165, 250, 0.48) 50%,
+    rgba(255, 255, 255, 0.22) 55%,
+    transparent 80%
+  );
+  background-size: 260% 100%;
+  animation: sweepLight 3.4s ease-in-out infinite;
+}
+
+@keyframes sweepLight {
+  0% {
+    background-position: 140% 0;
+  }
+  100% {
+    background-position: -140% 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-drift {
+    animation: heroDrift 24s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes heroDrift {
+  0% {
+    transform: scale(1.03) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.1) translate3d(-1.1%, -0.8%, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

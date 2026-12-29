@@ -1,0 +1,44 @@
+# ══════════════════════════════════════════════════════════════
+#  COMBASS HOLIDAYS – robots.txt
+#  Domain: https://combassholiday.com
+#  Updated: 2026-12-29
+# ══════════════════════════════════════════════════════════════
+
+# Allow all well-behaved crawlers full access
+User-agent: *
+Allow: /
+
+# Block access to build artifacts and dev-only paths
+Disallow: /src/
+Disallow: /.vite/
+Disallow: /node_modules/
+
+# Crawl-delay (optional – remove if not needed)
+# Crawl-delay: 1
+
+# ── Sitemap ────────────────────────────────────────────────────
+Sitemap: https://combassholiday.com/sitemap.xml
+
+# ── AI crawlers (opt-in for training with proper attribution) ──
+# Remove these blocks if you wish to disallow AI training crawlers.
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: CCBot
+Allow: /

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  COMBASS HOLIDAYS – XML Sitemap
+  Domain: https://combassholiday.com
+  Generated: 2026-12-29
+  Submit to: Google Search Console · Bing Webmaster Tools
+  Reference: https://www.sitemaps.org/schemas/sitemap/0.9
+-->
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+
+  <!-- ── HOMEPAGE ───────────────────────────────────────────────────────── -->
+  <url>
+    <loc>https://combassholiday.com/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://combassholiday.com/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://combassholiday.com/" />
+    <image:image>
+      <image:loc>https://combassholiday.com/images/hero-savannah.webp</image:loc>
+      <image:caption>Combass Holidays – Discover More. Travel Better.</image:caption>
+      <image:title>Travel Agency in India – Combass Holidays</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://combassholiday.com/images/combass-emblem-light.png</image:loc>
+      <image:caption>Combass Holidays OPC Private Limited – Nagercoil, Tamil Nadu</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ── SECTION ANCHORS (deep-linkable content) ───────────────────────── -->
+  <url>
+    <loc>https://combassholiday.com/#about</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://combassholiday.com/#packages</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://combassholiday.com/images/dest-andaman.webp</image:loc>
+      <image:caption>Andaman Islands Tour Packages – Combass Holidays</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://combassholiday.com/images/dest-kashmir.webp</image:loc>
+      <image:caption>Kashmir Tour Packages – Combass Holidays</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://combassholiday.com/#destinations</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://combassholiday.com/images/dest-dubai.webp</image:loc>
+      <image:caption>Dubai Tour Packages – Combass Holidays</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://combassholiday.com/images/dest-bali.webp</image:loc>
+      <image:caption>Bali Holiday Packages – Combass Holidays</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://combassholiday.com/#services</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://combassholiday.com/#comparison</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://combassholiday.com/images/masai-mara-plains.webp</image:loc>
+      <image:caption>Kenya Masai Mara Safari – Combass Holidays</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://combassholiday.com/#faq</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <url>
+    <loc>https://combassholiday.com/#contact</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://combassholiday.com/services</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- ── LEGAL PAGES ────────────────────────────────────────────────────── -->
+  <url>
+    <loc>https://combassholiday.com/privacy-policy</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://combassholiday.com/terms-and-conditions</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+</urlset>
