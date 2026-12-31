@@ -21,6 +21,7 @@ interface FormState {
   fullName: string;
   email: string;
   phone: string;
+  departureCity: string;
   destination: 'Kenya' | 'Tanzania' | 'Both';
   travelMonth: string;
   travellers: string;
@@ -44,7 +45,6 @@ const MONTHS = [
   'October',
   'November',
   'December',
-  'Flexible / Undecided',
 ] as const;
 
 const BUDGET_OPTIONS = [
@@ -79,6 +79,10 @@ function validateForm(state: FormState): FormErrors {
   if (phoneDigits.length < 7 || phoneDigits.length > 18) {
     errors.phone = 'Please enter a valid phone or WhatsApp number.';
   }
+  const departureCity = state.departureCity.trim();
+  if (departureCity.length < 2 || departureCity.length > 100) {
+    errors.departureCity = 'Enter your departure city (2–100 characters).';
+  }
   const count = Number(state.travellers);
   if (!Number.isInteger(count) || count < 1 || count > 30) {
     errors.travellers = 'Enter a whole number of travellers between 1 and 30.';
@@ -107,6 +111,7 @@ export function ContactSection({
     fullName: '',
     email: '',
     phone: '',
+    departureCity: '',
     destination: 'Kenya',
     travelMonth: 'August',
     travellers: '2',
@@ -167,6 +172,7 @@ export function ContactSection({
       `Name: ${sanitizeSingleLine(form.fullName, 100)}`,
       `Email: ${sanitizeSingleLine(form.email, 160)}`,
       `Phone / WhatsApp: ${sanitizeSingleLine(form.phone, 24)}`,
+      `Departure City: ${sanitizeSingleLine(form.departureCity, 100)}`,
       `Preferred Destination: ${form.destination}`,
       `Travel Month: ${form.travelMonth}`,
       `Travellers: ${form.travellers}`,
@@ -380,6 +386,35 @@ export function ContactSection({
                 </div>
 
                 <div>
+                  <label htmlFor="departureCity" className={labelClass}>
+                    Departure City *
+                  </label>
+                  <input
+                    id="departureCity"
+                    name="departureCity"
+                    type="text"
+                    required
+                    maxLength={100}
+                    autoComplete="address-level2"
+                    value={form.departureCity}
+                    onChange={(e) =>
+                      setForm({ ...form, departureCity: e.target.value })
+                    }
+                    className={inputClass}
+                    placeholder="e.g. Chennai"
+                    aria-invalid={Boolean(errors.departureCity)}
+                    aria-describedby={
+                      errors.departureCity ? 'departureCity-error' : undefined
+                    }
+                  />
+                  {errors.departureCity && (
+                    <p id="departureCity-error" className="mt-1 text-xs text-[#8C2D19]">
+                      {errors.departureCity}
+                    </p>
+                  )}
+                </div>
+
+                <div>
                   <label htmlFor="destination" className={labelClass}>
                     Preferred Destination *
                   </label>
@@ -503,7 +538,7 @@ export function ContactSection({
                       setForm({ ...form, requirements: e.target.value })
                     }
                     className={inputClass}
-                    placeholder="Share preferred departure city in India, optional hot-air balloon interest, or special requests..."
+                    placeholder="Share optional hot-air balloon interest or any special requests..."
                   />
                   {errors.requirements && (
                     <p className="mt-1 text-xs text-[#8C2D19]">

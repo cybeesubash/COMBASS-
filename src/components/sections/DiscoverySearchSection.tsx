@@ -17,6 +17,17 @@ const POPULAR_CHIPS = [
   { label: 'Dubai', value: 'Dubai' },
   { label: 'Switzerland', value: 'Switzerland' },
   { label: 'Bali', value: 'Bali' },
+  { label: 'Thailand', value: 'Thailand' },
+  { label: 'Sri Lanka', value: 'Sri Lanka' },
+  { label: 'Vietnam', value: 'Vietnam' },
+  { label: 'Japan', value: 'Japan' },
+  { label: 'Shimla · Himachal', value: 'Shimla Himachal Pradesh' },
+  { label: 'Meghalaya', value: 'Meghalaya' },
+  { label: 'Sikkim', value: 'Sikkim' },
+  { label: 'Arunachal Pradesh', value: 'Arunachal Pradesh' },
+  { label: 'Rajasthan', value: 'Rajasthan' },
+  { label: 'Kerala', value: 'Kerala' },
+  { label: 'Tamil Nadu', value: 'Tamil Nadu' },
 ] as const;
 
 export function DiscoverySearchSection({

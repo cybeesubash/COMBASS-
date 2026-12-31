@@ -144,9 +144,21 @@ export function TiltedCarouselSection({
   const [active, setActive] = useState(0); // start on Rome / Monaco / Alicante fan
   const [autoPlaying, setAutoPlaying] = useState(true);
   const [hovered, setHovered] = useState(false);
+  const [inView, setInView] = useState(false);
   const prefersReduced = useReducedMotion();
 
-  const isAutoRunning = autoPlaying && !hovered && !prefersReduced;
+  const isAutoRunning = autoPlaying && !hovered && !prefersReduced && inView;
+
+  useEffect(() => {
+    const section = document.getElementById('showcase-deck');
+    if (!section || typeof IntersectionObserver === 'undefined') return;
+    const observer = new IntersectionObserver(
+      ([entry]) => setInView(entry.isIntersecting),
+      { threshold: 0.15 },
+    );
+    observer.observe(section);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     if (!isAutoRunning) return;
@@ -191,7 +203,7 @@ export function TiltedCarouselSection({
           const scale = isCenter ? 1 : abs === 1 ? 0.88 : abs === 2 ? 0.76 : 0.65;
           const opacity = isCenter ? 1 : abs === 1 ? 0.85 : abs === 2 ? 0.42 : 0;
           // Play center + immediate neighbors smoothly at 2x
-          const playThisVideo = abs <= 1 && !prefersReduced;
+          const playThisVideo = abs <= 1 && inView && !prefersReduced;
 
           return (
             <motion.button

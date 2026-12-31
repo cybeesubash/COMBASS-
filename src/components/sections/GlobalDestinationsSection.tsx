@@ -103,6 +103,27 @@ const DESTINATIONS: readonly DestinationItem[] = [
   },
 ] as const;
 
+const DESTINATION_GROUPS = [
+  {
+    title: 'India',
+    places: [
+      'Andaman',
+      'Kashmir',
+      'Shimla · Himachal Pradesh',
+      'Meghalaya',
+      'Sikkim',
+      'Arunachal Pradesh',
+      'Rajasthan',
+      'Kerala',
+      'Tamil Nadu',
+    ],
+  },
+  {
+    title: 'International',
+    places: ['Kenya', 'Tanzania', 'Thailand', 'Sri Lanka', 'Bali', 'Vietnam', 'Japan'],
+  },
+] as const;
+
 interface GlobalDestinationsSectionProps {
   onEnquireDestination: (destName: string) => void;
   onScrollToSection: (selector: string) => void;
@@ -206,6 +227,26 @@ export function GlobalDestinationsSection({
                 </div>
               </div>
             </Reveal>
+          ))}
+        </div>
+
+        <div className="mt-14 grid gap-8 border-y border-[#0A1128]/12 py-8 md:grid-cols-2">
+          {DESTINATION_GROUPS.map((group) => (
+            <div key={group.title}>
+              <h3 className="font-display text-2xl text-[#050814]">{group.title}</h3>
+              <div className="mt-4 flex flex-wrap gap-2">
+                {group.places.map((place) => (
+                  <button
+                    key={place}
+                    type="button"
+                    onClick={() => onEnquireDestination(place)}
+                    className="border border-[#0A1128]/16 bg-white px-3.5 py-2 text-xs font-medium text-[#0F1D44] transition hover:border-[#2563EB] hover:text-[#1D4ED8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2563EB]"
+                  >
+                    {place}
+                  </button>
+                ))}
+              </div>
+            </div>
           ))}
         </div>
 

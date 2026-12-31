@@ -12,7 +12,7 @@ interface HeroSectionProps {
 
 const FEATURED_CARDS = [
   {
-    title: 'Andaman Coastal',
+    title: 'Andaman Coastal Escape',
     price: '₹14,999',
     location: 'Port Blair & Havelock',
     duration: '3N / 4D',
@@ -21,7 +21,7 @@ const FEATURED_CARDS = [
     target: '#packages',
   },
   {
-    title: 'Three Island Escape',
+    title: 'Andaman — Three Island Escape',
     price: '₹16,499',
     location: 'Port Blair · Havelock · Neil',
     duration: '4N / 5D',
@@ -30,12 +30,12 @@ const FEATURED_CARDS = [
     target: '#packages',
   },
   {
-    title: 'Kenya Grand Safari',
-    price: 'On Request',
-    location: 'Nairobi · Mara · Amboseli',
-    duration: '7N / 8D',
-    image: '/images/dest-amboseli.webp',
-    alt: 'African elephants crossing Amboseli plains beneath Mount Kilimanjaro',
+    title: 'The Masai Mara Escape',
+    price: '₹98,899',
+    location: 'Kenya · Masai Mara',
+    duration: '3N / 4D',
+    image: '/images/masai-mara-plains.webp',
+    alt: 'Golden Masai Mara savannah at sunrise with acacia trees and open plains',
     target: '#grand-itinerary',
   },
 ] as const;

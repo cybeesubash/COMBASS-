@@ -81,27 +81,29 @@ export function ReelsShowcaseSection() {
       'ontouchstart' in window || navigator.maxTouchPoints > 0;
   }, []);
 
-  // Play videos only when visible in viewport for crisp mobile & desktop load speed
+  // Play only the reel cards currently visible in the swipeable track.
   useEffect(() => {
-    const section = sectionRef.current;
-    if (!section || typeof IntersectionObserver === 'undefined') return;
+    const track = trackRef.current;
+    if (!track || typeof IntersectionObserver === 'undefined') return;
     const io = new IntersectionObserver(
       (entries) => {
-        const isVisible = entries.some((e) => e.isIntersecting);
-        for (const r of REELS) {
-          const el = document.getElementById(r.id) as HTMLVideoElement | null;
-          if (!el) continue;
-          if (isVisible && !pausedMap[r.id]) {
-            el.muted = true;
-            el.play().catch(() => {});
+        for (const entry of entries) {
+          const video = entry.target as HTMLVideoElement;
+          const shouldPlay = entry.isIntersecting && !pausedMap[video.id];
+          if (shouldPlay) {
+            video.muted = true;
+            video.play().catch(() => {});
           } else {
-            el.pause();
+            video.pause();
           }
         }
       },
-      { threshold: 0.12 }
+      { root: track, threshold: 0.55 }
     );
-    io.observe(section);
+    for (const reel of REELS) {
+      const video = document.getElementById(reel.id);
+      if (video) io.observe(video);
+    }
     return () => io.disconnect();
   }, [pausedMap]);
 
@@ -317,7 +319,6 @@ export function ReelsShowcaseSection() {
                 id={reel.id}
                 src={reel.src}
                 poster={reel.poster}
-                autoPlay
                 loop
                 muted
                 playsInline

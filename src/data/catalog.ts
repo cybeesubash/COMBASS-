@@ -37,26 +37,6 @@ export const CATALOG_PACKAGES: readonly CatalogPackage[] = [
   // ═══════════════════════════════════════════════════════════
 
   {
-    id: 'kashmir-whispers',
-    destination: 'Kashmir',
-    title: 'Whispers of Kashmir',
-    route: 'Srinagar · Valley Highlights',
-    duration: 'Custom / Confirm on Enquiry',
-    category: 'Editorial Escape',
-    priceLabel: 'Price on Request',
-    featured: true,
-    summary:
-      'Peaceful Kashmir travel brochure highlighting quiet lakesides, valley drives, and slow Himalayan discovery. A journey for those who travel to feel, not just to see.',
-    highlights: [
-      'Dal Lake shikara rides & floating gardens',
-      'Custom departure dates & hotel upgrades',
-      'Direct quotation shared on request',
-    ],
-    image: '/images/dest-kashmir.webp',
-    alt: 'Calm reflective Dal Lake waters at dawn in Srinagar, Kashmir Valley',
-  },
-
-  {
     id: 'kenya-short-safari',
     destination: 'Kenya',
     title: 'Kenya Short Safari',
@@ -103,7 +83,7 @@ export const CATALOG_PACKAGES: readonly CatalogPackage[] = [
   {
     id: 'andaman-coastal-escape',
     destination: 'Andaman',
-    title: 'Coastal Escape',
+    title: 'Andaman Coastal Escape',
     route: 'Port Blair · Havelock Island',
     duration: '3 Nights / 4 Days',
     mealPlan: 'CPAI (Room + Breakfast)',
@@ -224,7 +204,7 @@ export const CATALOG_PACKAGES: readonly CatalogPackage[] = [
   {
     id: 'andaman-three-island',
     destination: 'Andaman',
-    title: 'Three Island Getaway',
+    title: 'Andaman — Three Island Escape',
     route: 'Port Blair · Havelock · Neil Island',
     duration: '4 Nights / 5 Days',
     mealPlan: 'CPAI (Room + Breakfast)',
@@ -412,6 +392,25 @@ export const CATALOG_PACKAGES: readonly CatalogPackage[] = [
     ],
     image: '/images/wildlife-lion.webp',
     alt: 'Male African lion resting in golden Masai Mara grasses',
+  },
+  {
+    id: 'kenya-masai-mara-escape',
+    destination: 'Kenya',
+    title: 'The Masai Mara Escape',
+    route: 'Kenya · Masai Mara',
+    duration: '3 Nights / 4 Days',
+    category: 'Safari Escape',
+    priceLabel: 'Starts at ₹98,899',
+    priceNote: 'Confirm availability, inclusions & applicable taxes',
+    summary:
+      'A focused four-day Masai Mara safari escape. Ask our travel desk to confirm the travel dates, lodge, inclusions, and final quotation.',
+    highlights: [
+      '3-night / 4-day Masai Mara stay',
+      'Starting rate ₹98,899',
+      'Availability and final details confirmed on enquiry',
+    ],
+    image: '/images/masai-mara-plains.webp',
+    alt: 'Golden Masai Mara savannah at sunrise with acacia trees and open plains',
   },
   {
     id: 'kenya-grand-safari',
